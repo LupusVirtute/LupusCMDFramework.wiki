@@ -2,11 +2,11 @@
 There's multiple of annotations you can use all of them or none of them if you want to  
 Below you can find list of every annotation and what each of them do  
 - Annotations Classes
-  - Continuous
-  - HelpCMD
+  - [https://github.com/LupusVirtute/LupusCMDFramework/wiki/Continuous-Annotation](Continuous)
+  - [https://github.com/LupusVirtute/LupusCMDFramework/wiki/HelpCMD-Annotation](HelpCMD)
 - General Annotations
-  - Aliases
-  - Async
+  - [https://github.com/LupusVirtute/LupusCMDFramework/wiki/Aliases-Annotation](Aliases)
+  - [https://github.com/LupusVirtute/LupusCMDFramework/wiki/Async-Annotation](Async)
   - Conditions
   - Desc
   - NoPerm
