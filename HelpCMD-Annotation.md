@@ -10,4 +10,5 @@ class MiscCMD {
     }
 }
 ```
+Output:
 ![/misc help command](https://github.com/LupusVirtute/LupusCMDFramework/blob/main/images/MiscHelp.gif)
