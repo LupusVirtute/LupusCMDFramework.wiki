@@ -1,4 +1,6 @@
 This annotation serves you well if you don't really want any Superior Command that means the Class command name is entirely missed and it registers individual methods as commands  
+  
+  
 Example:
 ```kotlin
 @Continuous
@@ -12,4 +14,4 @@ class MiscCMD {
 }
 ```
 Result:  
-![/killx and /godmode](http://i.imgur.com/YYWemNU.gif)
+![/killx and /godmode](https://github.com/LupusVirtute/LupusCMDFramework/blob/main/images/ContinuousCommand.gif)
