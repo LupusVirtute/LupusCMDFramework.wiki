@@ -4,7 +4,6 @@ Below you can find list of every annotation and what each of them do
 - Annotations Classes
   - Continuous
   - HelpCMD
-  - SubCommand
 - General Annotations
   - Aliases
   - Async
