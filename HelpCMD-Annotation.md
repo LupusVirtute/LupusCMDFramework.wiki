@@ -1,5 +1,5 @@
 Writing help commands is really tedious no more just use this one annotation and you're done for the rest of your command writing
-```
+```kotlin
 @HelpCMD
 class MiscCMD {
     fun killx(executor: Player, toBeKilled: Player): String {
