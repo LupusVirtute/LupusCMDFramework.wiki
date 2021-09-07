@@ -8,7 +8,7 @@ Below you can find list of every annotation and what each of them do
   - [Aliases](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Aliases-Annotation)
   - [Async](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Async-Annotation)
   - [Conditions](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Conditions-Annotation)
-  - Desc
+  - [Desc](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Desc-Annotation)
   - NoPerm
   - Perm
 - Method Annotations
