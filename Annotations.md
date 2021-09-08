@@ -9,8 +9,8 @@ Below you can find list of every annotation and what each of them do
   - [Async](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Async-Annotation)
   - [Conditions](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Conditions-Annotation)
   - [Desc](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Desc-Annotation)
-  - NoPerm
-  - Perm
+  - [NoPerm](https://github.com/LupusVirtute/LupusCMDFramework/wiki/NoPerm-Annotation)
+  - [Perm](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Perm-Annotation)
 - Method Annotations
   - CMDPass
   - Default
