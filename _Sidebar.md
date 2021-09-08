@@ -1,3 +1,4 @@
+- [Maven installation](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Maven-Usage)
 - Annotations Classes
   - [Continuous](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Continuous-Annotation)
   - [HelpCMD](https://github.com/LupusVirtute/LupusCMDFramework/wiki/HelpCMD-Annotation)
