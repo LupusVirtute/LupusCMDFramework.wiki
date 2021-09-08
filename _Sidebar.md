@@ -1,0 +1,18 @@
+- Annotations Classes
+  - [Continuous](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Continuous-Annotation)
+  - [HelpCMD](https://github.com/LupusVirtute/LupusCMDFramework/wiki/HelpCMD-Annotation)
+- General Annotations
+  - [Aliases](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Aliases-Annotation)
+  - [Async](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Async-Annotation)
+  - [Conditions](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Conditions-Annotation)
+  - [Desc](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Desc-Annotation)
+  - [NoPerm](https://github.com/LupusVirtute/LupusCMDFramework/wiki/NoPerm-Annotation)
+  - [Perm](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Perm-Annotation)
+- Method Annotations
+  - CMDPass
+  - Default
+  - Syntax
+  - NotCMD - Marks method as not a command
+- Parameter Annotations
+  - Optional (ToDo)
+  - ParamName
