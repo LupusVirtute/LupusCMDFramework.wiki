@@ -15,7 +15,7 @@ Below you can find list of every annotation and what each of them do
   - CMDPass
   - Default
   - Syntax
-  - NotCMD
+  - NotCMD - Marks method as not a command
 - Parameter Annotations
   - Optional (ToDo)
   - ParamName
