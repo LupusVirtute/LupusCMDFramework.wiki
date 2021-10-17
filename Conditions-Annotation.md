@@ -21,7 +21,7 @@ So basically in the `org.lupus.commands.core.data.ConditionFun` you got class Co
 abstract class ConditionFun() {
 
 	// The response player receives if condition failed
-	open fun getResponse(sender: CommandSender, commandLupi: CommandLupi, args: Array<Any>): String {
+	open fun getResponse(sender: CommandSender, commandLupi: CommandLupi, args: Array<Any>): Any {
 		return ""
 	}
 
