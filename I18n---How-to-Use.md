@@ -36,3 +36,18 @@ run-message=Yay you ran command!
 ```
 Will output to player the following:  "Yay you ran command!"
 
+## Usage in other parts of the code
+```kotlin
+val messsageKeyPath = "something"
+val valueMessage = "lol"
+
+val tagResolverBuilder = TagResolver.builder()
+// Resolve <something> to lol
+tagResolverBuilder.resolver(PlaceHolder(messageKeyPath, valueMessage))
+
+val message = I18nMessage(myPlugin, messageKeyPath, tagResolverBuilder.build())
+message.send(playerISendTo)
+// or if you want to get component
+val componentMsg = message.getI18nResponse()
+```
+
