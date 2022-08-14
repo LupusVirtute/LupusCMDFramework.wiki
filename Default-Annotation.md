@@ -1,4 +1,4 @@
-# @Default annotation
+# Default annotation
 Default annotation says that this certain function is considered as a default method that means with the following code below:
 ```kotlin
 import org.bukkit.command.CommandSender
