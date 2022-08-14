@@ -12,6 +12,5 @@ class TestCMD {
     }
 }
 ```
-Results In
+Results In:  
 ![Animation](https://user-images.githubusercontent.com/44524396/184522107-fbec12c2-c9b8-4f96-b2a8-006b81aa8825.gif)
-:
