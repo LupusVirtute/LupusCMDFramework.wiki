@@ -13,7 +13,7 @@ Below you can find list of every annotation and what each of them do
   - [Perm](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Perm-Annotation)
 - Method Annotations
   - CMDPass
-  - Default
+  - [Default](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Default-Annotation)
   - Syntax
   - NotCMD - Marks method as not a command
 - Parameter Annotations
