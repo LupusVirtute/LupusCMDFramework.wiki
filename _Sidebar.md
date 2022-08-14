@@ -11,7 +11,7 @@
   - [Perm](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Perm-Annotation)
 - Method Annotations
   - CMDPass
-  - Default
+  - [Default](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Default-Annotation)
   - Syntax
   - NotCMD - Marks method as not a command
 - Parameter Annotations
