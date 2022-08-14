@@ -17,5 +17,5 @@ Below you can find list of every annotation and what each of them do
   - Syntax
   - NotCMD - Marks method as not a command
 - Parameter Annotations
-  - Optional (ToDo)
+  - [Optional](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Optional-Annotation)
   - ParamName
