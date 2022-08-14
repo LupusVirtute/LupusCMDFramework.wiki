@@ -1,5 +1,5 @@
 # Optional annotation
-Let's say you want to give player default choices when he's lazy but don't really know how
+Let's say you want to give player default choices when he's lazy but don't really know how  
 Optional annotation is just for that without it you wouldn't be able to set default optional values for arguments but keep in mind that their values must be valid at compile time  
 **MAKE OPTIONAL ARGUMENTS FROM THE END NOT IN THE MIDDLE OF PARAMS AND CERTAINLY DON'T PUT IT ON SENDER**
 ```kotlin
