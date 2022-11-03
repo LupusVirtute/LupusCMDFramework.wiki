@@ -16,7 +16,7 @@
   - Method Annotations
     - [CMDPass](https://github.com/LupusVirtute/LupusCMDFramework/wiki/CMDPass)
     - [Default](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Default-Annotation)
-    - Syntax
+    - [Syntax](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Syntax)
     - NotCMD - Marks method as not a command
   - Parameter Annotations
     - [Optional](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Optional-Annotation)
