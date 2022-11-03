@@ -12,7 +12,7 @@ You can also delve deep into code documentation and figure your way out with I18
 
 So if you want to use I18nMessage and send messages you can do it in different ways  
 ### Simplest way with placeholders:
-```
+```kotlin
 val epochString = Instant.now().epochSecond.toString()
 val optionalPlaceholders = arrayOf(
   Placeholder.parsed("seconds",epochString)
@@ -22,7 +22,7 @@ val message = I18nMessage(yourPLugin, "path-to-your-msg", optionalPlaceholders)
 val response: Component = message.getI18nResponse(optionalLocale)
 ```
 ### Simplest way without Placeholders: 
-```
+```kotlin
 val message = I18nMessage(yourPLugin, "path-to-your-msg")
 val response: Component = message.getI18nResponse(optionalLocale)
 ```
