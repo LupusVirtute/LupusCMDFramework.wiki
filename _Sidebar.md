@@ -1,6 +1,7 @@
 - [Maven installation](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Maven-Usage)
 - I18n
   - [Initializing](https://github.com/LupusVirtute/LupusCMDFramework/wiki/I18n---Initializing)
+  - [Usage](https://github.com/LupusVirtute/LupusCMDFramework/wiki/I18n---Usage)
 - Annotations
   - Annotations Classes
     - [Continuous](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Continuous-Annotation)
