@@ -1,0 +1,32 @@
+From 0.7.15 You can use dependency injector in class by using `@Dependency` and  
+setting private setter you can get dependency injection working
+This example command:
+```kotlin
+class TestCMD {
+    @Dependency
+    var myPlugin: YourPlugin? = null
+        private set
+
+    fun b(ex: CommandSender): String {
+        return "my plugin name is ${myPlugin?.name}"
+    }
+}
+```
+With this initialization in onEnable Function in your plugin
+```kotlin
+        DependencyInjectorMap.addDependency(this, YourPlugin::class.java, this) // This is dependency injector adder
+
+        Scanner.initPluginI18n(this) // You just initialize I18n support for the plugin you need to enable it otherwise you don't get i18n support
+        Scanner.initPluginTabComplete(this) // Enable tab completion
+
+
+
+        val commands = listOf(
+            ClazzScanner(this, "com.lupus.commands").scan(TestCMD::class.java),
+        )
+
+        Scanner.registerCommands(this, commands.filterNotNull())
+```
+
+Produces following result:  
+![ezgif-5-fb23de199f](https://user-images.githubusercontent.com/44524396/200037856-807be341-c781-45b1-a559-8f8243532cd2.gif)
