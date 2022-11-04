@@ -23,11 +23,11 @@
     - [CMDPass](https://github.com/LupusVirtute/LupusCMDFramework/wiki/CMDPass)
     - [Default](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Default-Annotation)
     - [Syntax](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Syntax)
+    - [Filtering](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Filter)
     - NotCMD - Marks method as not a command
   - Parameter Annotations
     - [Optional](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Optional-Annotation)
     - [ParamName](https://github.com/LupusVirtute/LupusCMDFramework/wiki/ParamName)
 - Additional
   - [My own argument](https://github.com/LupusVirtute/LupusCMDFramework/wiki/ArgumentTypes)
-  - [Filtering](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Filter)
   - [Dependency Injection](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Dependency-Injection)
