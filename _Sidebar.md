@@ -17,6 +17,7 @@
     - [Desc](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Desc-Annotation)
     - [NoPerm](https://github.com/LupusVirtute/LupusCMDFramework/wiki/NoPerm-Annotation)
     - [Perm](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Perm-Annotation)
+    - [Cooldowns](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Cooldown)
   - Method Annotations
     - [CMDPass](https://github.com/LupusVirtute/LupusCMDFramework/wiki/CMDPass)
     - [Default](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Default-Annotation)
