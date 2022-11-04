@@ -42,7 +42,7 @@ class SomeCMD {
   }
 }
 ```
-`placeholder-key-1` and `placeholder-value-1` corresponds to the placeholder replacement it is being translated to:
+`placeholder-key-1` and `placeholder-value-1` corresponds to the placeholder replacement it is being translated to array of:
 
 ```kotlin
 Placeholder.parsed("placeholder-key-1", "placeholder-value-1")
