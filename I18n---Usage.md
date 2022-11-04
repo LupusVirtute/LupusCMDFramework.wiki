@@ -1,7 +1,7 @@
 So it's I18n usage time and it's really easy to do!  
   
 You should use I18n by using `I18nMessage(yourPlugin, "path-to-your-msg", optionalPlaceholders)` class  
-"path-to-your-msg" corresponds to path to your message in I18n properties file
+"path-to-your-msg" corresponds to path to your message in I18n properties file  
 Properties file can be localized in your resources folder  
 It should look something like this syntax for files is `messages-[language].properties` you can add multiple languages and handle multiple at once  
 
