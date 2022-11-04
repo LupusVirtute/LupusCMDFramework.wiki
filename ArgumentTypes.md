@@ -1,0 +1,18 @@
+You can add your own arguments you just need to inherit from ArgumentType class  
+here is an example of the properly implemented ArgumentType  
+```kotlin
+object WorldType : ArgumentType(WorldType::class.java) {
+	override fun conversion(sender: CommandSender, vararg input: String): Any? {
+		return Bukkit.getWorld(input[0])
+	}
+
+	override fun autoComplete(sender: CommandSender, vararg input: String): MutableList<String> {
+		return Bukkit
+			.getWorlds()
+			.map {
+				it.name
+			}
+			.toMutableList()
+	}
+}
+```
