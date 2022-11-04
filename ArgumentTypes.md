@@ -16,3 +16,5 @@ object WorldType : ArgumentType(WorldType::class.java) {
 	}
 }
 ```
+
+You also would need to register it you can use the function in `ArgumentTypeList.register(type: ArgumentType)` register before your command registration
