@@ -12,3 +12,4 @@ Currently implemented types are:
 - org.jetbrains.UInt
 - org.bukkit.util.Vector
 - org.bukkit.World
+- org.bukkit.plugin.java.JavaPlugin
