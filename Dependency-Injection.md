@@ -38,4 +38,8 @@ With this initialization in onEnable Function in your plugin
 ```
 
 Produces following result:  
-![ezgif-5-fb23de199f](https://user-images.githubusercontent.com/44524396/200037856-807be341-c781-45b1-a559-8f8243532cd2.gif)
+![ezgif-5-fb23de199f](https://user-images.githubusercontent.com/44524396/200037856-807be341-c781-45b1-a559-8f8243532cd2.gif)  
+  
+My plugin.yml looks like this:  
+![image](https://user-images.githubusercontent.com/44524396/200073609-53e69208-4733-4f84-b075-7d8469540c78.png)
+
