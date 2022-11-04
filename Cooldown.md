@@ -13,4 +13,5 @@ class TestCMD {
 }
 ```
 Produces the following:  
-![ezgif-5-1b3f14ed61](https://user-images.githubusercontent.com/44524396/200008435-0ec8e8ed-95b9-465a-ad18-5a6f993bff22.gif)
+![ezgif-5-1b3f14ed61](https://user-images.githubusercontent.com/44524396/200008435-0ec8e8ed-95b9-465a-ad18-5a6f993bff22.gif)  
+Also you can get the cooldown not only for methods but for whole class as well
