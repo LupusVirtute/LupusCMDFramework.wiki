@@ -29,3 +29,4 @@
     - [ParamName](https://github.com/LupusVirtute/LupusCMDFramework/wiki/ParamName)
 - Additional
   - [My own argument](https://github.com/LupusVirtute/LupusCMDFramework/wiki/ArgumentTypes)
+  - [Filtering](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Filter)
