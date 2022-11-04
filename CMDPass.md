@@ -35,3 +35,5 @@ Gives following output
 
 
 ![2022-09-04 19-40-50](https://user-images.githubusercontent.com/44524396/188327050-fb723777-108a-4d00-8199-4e69604d13fc.gif)
+
+You could also add `@Continuous` annotation in `AnotherTestingCMD` class for the simpler every subcommand will apply `/test run 10 run 100`
