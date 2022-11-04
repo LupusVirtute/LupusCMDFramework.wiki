@@ -25,3 +25,5 @@
   - Parameter Annotations
     - [Optional](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Optional-Annotation)
     - [ParamName](https://github.com/LupusVirtute/LupusCMDFramework/wiki/ParamName)
+- Additional
+  - [My own argument](https://github.com/LupusVirtute/LupusCMDFramework/wiki/ArgumentTypes)
