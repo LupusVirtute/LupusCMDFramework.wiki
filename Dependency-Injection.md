@@ -7,6 +7,10 @@ class TestCMD {
     var myPlugin: YourPlugin? = null
         private set
 
+    @Dependency
+    var something: Server = null
+        private set
+
     fun b(ex: CommandSender): String {
         return "my plugin name is ${myPlugin?.name}"
     }
@@ -14,7 +18,12 @@ class TestCMD {
 ```
 With this initialization in onEnable Function in your plugin
 ```kotlin
-        DependencyInjectorMap.addDependencies(this, this, Bukkit.getServer()) // This is dependency injector class adder you can add your custom classes to inject
+        DependencyInjectorMap.addDependencies(this, hashMapOf(
+                Server::class.java to Bukkit.getServer(),
+                YourPlugin::class.java to this
+            )
+        ) // This is dependency injector class adder you can add your custom classes to inject
+       // With this injector we are injecting bukkit server and this plugin 
 
         Scanner.initPluginI18n(this) // You just initialize I18n support for the plugin you need to enable it otherwise you don't get i18n support
         Scanner.initPluginTabComplete(this) // Enable tab completion
