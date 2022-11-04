@@ -21,4 +21,4 @@
     - NotCMD - Marks method as not a command
   - Parameter Annotations
     - [Optional](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Optional-Annotation)
-    - ParamName
+    - [ParamName](https://github.com/LupusVirtute/LupusCMDFramework/wiki/ParamName)
