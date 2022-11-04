@@ -32,3 +32,4 @@
   - [My own argument](https://github.com/LupusVirtute/LupusCMDFramework/wiki/ArgumentTypes)
   - [Dependency Injection](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Dependency-Injection)
   - [Current conditions list](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Current-Conditions-List)
+  - [Current type list](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Current-Types-List)
