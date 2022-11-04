@@ -37,7 +37,7 @@ initialized in `onEnable()` method
             ClazzScanner(this, "com.lupus.commands").scan(TestCMD::class.java),
         )
 
-        Scanner.registerCommands(this, commands.filterNotNull())
+        Scanner.registerCommands(this, commands.filterNotNull()) // Register commands faster scanner see https://github.com/LupusVirtute/LupusCMDFramework/wiki/Starting-Out---Initializing-Commands-by-class
 
     }
 ```
