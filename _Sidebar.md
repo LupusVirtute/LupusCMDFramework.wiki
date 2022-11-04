@@ -2,6 +2,7 @@
 - I18n
   - [Initializing](https://github.com/LupusVirtute/LupusCMDFramework/wiki/I18n---Initializing)
   - [Usage](https://github.com/LupusVirtute/LupusCMDFramework/wiki/I18n---Usage)
+  - [Command Usage](https://github.com/LupusVirtute/LupusCMDFramework/wiki/I18n---Usage-with-commands)
 - Annotations
   - Annotations Classes
     - [Continuous](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Continuous-Annotation)
