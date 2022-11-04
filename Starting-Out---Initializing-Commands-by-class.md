@@ -2,6 +2,8 @@ It is much more quicker to initialize by classes still you can do it
 All you need to do is to Initialize properly ClazzScanner Class Instance  
 Following code is representing example initialization via class Scanner
 ```kotlin
+// Better if these two get initialized before commands are because some parts of the commands are using these two modules
+// If they're not enabled for plugin they will just throw warnings
 Scanner.initPluginI18n(plugin) // You just initialize I18n support for the plugin you need to enable it otherwise you don't get i18n support
 Scanner.initPluginTabComplete(plugin) // Enable tab completion
 
