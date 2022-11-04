@@ -4,11 +4,11 @@ This example command:
 ```kotlin
 class TestCMD {
     @Dependency
-    var myPlugin: YourPlugin? = null
+    lateinit var myPlugin: YourPlugin
         private set
 
     @Dependency
-    var something: Server = null
+    lateinit var something: Server
         private set
 
     fun b(ex: CommandSender): String {
