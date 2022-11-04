@@ -14,7 +14,7 @@ class TestCMD {
 ```
 With this initialization in onEnable Function in your plugin
 ```kotlin
-        DependencyInjectorMap.addDependency(this, YourPlugin::class.java, this) // This is dependency injector adder
+        DependencyInjectorMap.addDependency(this, YourPlugin::class.java, this) // This is dependency injector class adder you can add your custom classes to inject
 
         Scanner.initPluginI18n(this) // You just initialize I18n support for the plugin you need to enable it otherwise you don't get i18n support
         Scanner.initPluginTabComplete(this) // Enable tab completion
