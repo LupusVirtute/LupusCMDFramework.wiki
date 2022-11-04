@@ -12,7 +12,7 @@ class TestCMD {
         private set
 
     fun b(ex: CommandSender): String {
-        return "my plugin name is ${myPlugin?.name}"
+        return "my plugin name is ${myPlugin.name}"
     }
 }
 ```
