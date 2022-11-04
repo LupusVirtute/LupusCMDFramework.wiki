@@ -1,0 +1,14 @@
+Currently implemented types are:  
+- org.jetbrains.kotlin.Boolean
+- org.bukkit.command.CommandSender
+- org.jetbrains.kotlin.Double
+- org.jetbrains.kotlin.Float
+- Greedy String takes everything after it none argument shall be spared!
+- org.jetbrains.kotlin.Int
+- java.time.Instant
+- org.bukkit.OfflinePlayer counts everyone including online players
+- org.bukkit.entity.Player
+- org.jetbrains.kotlin.String
+- org.jetbrains.UInt
+- org.bukkit.util.Vector
+- org.bukkit.World
