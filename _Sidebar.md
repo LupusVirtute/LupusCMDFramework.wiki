@@ -30,3 +30,4 @@
 - Additional
   - [My own argument](https://github.com/LupusVirtute/LupusCMDFramework/wiki/ArgumentTypes)
   - [Filtering](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Filter)
+  - [Dependency Injection](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Dependency-Injection)
