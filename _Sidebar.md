@@ -1,6 +1,7 @@
 - [Maven installation](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Maven-Usage)
 - Initializing commands
   - [Scanner](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Starting-Out---Initializing-Scanner)
+  - [Class Scanner](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Starting-Out---Initializing-Commands-by-class)
 - I18n
   - [Initializing](https://github.com/LupusVirtute/LupusCMDFramework/wiki/I18n---Initializing)
   - [Usage](https://github.com/LupusVirtute/LupusCMDFramework/wiki/I18n---Usage)
