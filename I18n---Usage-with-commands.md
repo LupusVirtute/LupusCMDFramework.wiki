@@ -1,0 +1,63 @@
+You can also use I18n in commands  
+  
+Look at the following example:
+```kotlin
+class SomeCMD {
+  fun test(player: Player): String {
+    return "<path-to-i18n-message>"
+  }
+}
+```
+It will use i18n message you can also write it as such:
+
+```kotlin
+class SomeCMD {
+  fun test(player: Player): Component {
+    val message = I18nMessage(yourPlugin, "path-to-i18n-message")
+    return message.getI18nResponse()
+  }
+}
+```
+
+There are a few methods on returning i18n in command there are a few of them:
+
+### Simplest string
+```kotlin
+class SomeCMD {
+  fun test(player: Player): String {
+    return "<path-to-i18n-message>"
+  }
+}
+```
+
+### Simplest array
+```kotlin
+class SomeCMD {
+  fun test(player: Player): Array<String> {
+    return arrayOf("<path-to-i18n-message>", 
+"placeholder-key-1", "placeholder-value-1", 
+"placeholder-key-2", "placeholder-value-2",
+// ...
+"placeholder-key-n", "placeholder-value-n")
+  }
+}
+```
+`placeholder-key-1` and `placeholder-value-1` corresponds to the placeholder replacement it is being translated to:
+
+```kotlin
+Placeholder.parsed("placeholder-key-1", "placeholder-value-1")
+Placeholder.parsed("placeholder-key-2", "placeholder-value-2")
+// ...
+Placeholder.parsed("placeholder-key-n", "placeholder-value-n")
+```
+
+### Simply using i18n Message
+
+```kotlin
+class SomeCMD {
+  fun test(player: Player): I18nMessage{
+    val message = I18nMessage(yourPlugin, "path-to-i18n-message")
+    return message
+  }
+}
+```
