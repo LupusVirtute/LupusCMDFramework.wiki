@@ -1,6 +1,6 @@
 `@Syntax("Your syntax")`
 
-```
+```kotlin
 
 @HelpCMD
 class TestCMD {
