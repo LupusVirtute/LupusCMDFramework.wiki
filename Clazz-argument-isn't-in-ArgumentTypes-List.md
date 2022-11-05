@@ -1,0 +1,1 @@
+This basically means that type of parameter for your function that was defined wasn't one of the registered parsable types specified in ArgumentTypeList you can add your own arguments with https://github.com/LupusVirtute/LupusCMDFramework/wiki/ArgumentTypes
