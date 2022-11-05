@@ -33,3 +33,4 @@
   - [Dependency Injection](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Dependency-Injection)
   - [Current conditions list](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Current-Conditions-List)
   - [Current type list](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Current-Types-List)
+  - [Edge Cases](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Edge-Cases)
