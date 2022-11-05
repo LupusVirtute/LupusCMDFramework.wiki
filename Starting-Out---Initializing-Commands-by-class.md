@@ -10,7 +10,7 @@ Scanner.initPluginTabComplete(plugin) // Enable tab completion
 val commands = listOf(
   ClazzScanner(plugin, packageName).scan(YourClass::class.java),
 ) // List of scanned classes you need just to add your classes like this one i added to list
-// packageName - package name where command exists
+// packageName - package name where class exists
 Scanner.registerCommands(plugin, commands.filterNotNull()) // We also filtered out the null commands
 
 ```
