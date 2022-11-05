@@ -36,3 +36,4 @@
   - [Edge Cases](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Edge-Cases)
 - Errors
   - [Infinite Loops](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Infinite-Loops)
+  - [Invalid annotation type](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Invalid-annotation-error)
