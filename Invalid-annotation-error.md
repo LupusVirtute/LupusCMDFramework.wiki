@@ -1,0 +1,1 @@
+IllegalStateException Invalid annotation type should only appear if in any of the modifiers annotation given wasn't of the correct type
