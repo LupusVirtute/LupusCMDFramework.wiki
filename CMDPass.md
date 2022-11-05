@@ -14,7 +14,7 @@ Usage:
 package com.lupus.tester.commands
 
 class TestCMD {
-    @CMDPass("commands.AnotherTestingCMD")
+    @CMDPass("AnotherTestingCMD")
     fun run(ex: CommandSender, value: Int) {
     }
 }
