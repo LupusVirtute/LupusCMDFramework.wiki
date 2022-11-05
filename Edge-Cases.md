@@ -3,7 +3,7 @@ So given this willy wonka of the code:
 class TestCMD {
     @CMDPass("OtherCMD")
     fun b(ex: CommandSender, input: String): String {
-        return "i am king"
+        return "i am king of $input"
     }
 
     class SomeOtherCMD {
@@ -29,7 +29,7 @@ class OtherCMD(val input: String) {
 it will just work and create commands with endpoints like:
 ```
 /test someother c => returns "Hello world"
-/test b someValue => returns "someValue" # Appreantly default method activates when no further subCommand was provided
+/test b someValue => returns "i am king of someValue" # Appreantly default method activates when no further subCommand was provided
 /test b someValue other a => returns "someValue"
 /test b someValue other another b => returns "someValue"
 ```
