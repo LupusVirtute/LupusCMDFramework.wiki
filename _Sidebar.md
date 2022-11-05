@@ -37,3 +37,4 @@
 - Errors
   - [Infinite Loops](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Infinite-Loops)
   - [Invalid annotation type](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Invalid-annotation-error)
+  - [Clazz argument isn't in ArgumentTypesList](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Clazz-argument-isn't-in-ArgumentTypes-List)
