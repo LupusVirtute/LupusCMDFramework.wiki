@@ -29,8 +29,8 @@ class OtherCMD(val input: String) {
 it will just work and create commands with endpoints like:
 ```
 /test someother c => returns "Hello world"
-/test b someValue => returns "i am king of someValue" # Apperantly default method activates when no further subCommand was provided
-/test b someValue other a => returns "someValue"
-/test b someValue other another b => returns "someValue"
+/test b [input] => returns "i am king of [input]" # Apperantly default method activates when no further subCommand was provided
+/test b [input] other a => returns "[input]"
+/test b [input] other another b => returns "[input]"
 ```
 It all apparently works it's ugly but that's okay you can also create infinite loops more about in infinite loops
