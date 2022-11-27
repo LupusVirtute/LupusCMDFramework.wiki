@@ -9,7 +9,7 @@ class TestCMD {
 
     @Dependency
     lateinit var something: Server
-        private set
+        private set // You need to set private set otherwise kotlin will generate setter methods and framework will mistakenly take it as a command
 
     fun b(ex: CommandSender): String {
         return "my plugin name is ${myPlugin.name}"
