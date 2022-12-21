@@ -62,7 +62,7 @@ class SomeCMD {
 }
 ```
 
-### If you don't want to return nothing to player just use `Component.empty()`
+### If you want to return nothing to player just use `Component.empty()`
 Since 0.7.20 you can use Component.empty() for the framework to ignore response to the player
 ```kotlin
 class SomeCMD {
