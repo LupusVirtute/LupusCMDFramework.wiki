@@ -28,6 +28,7 @@
   - Parameter Annotations
     - [Optional](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Optional-Annotation)
     - [ParamName](https://github.com/LupusVirtute/LupusCMDFramework/wiki/ParamName)
+    - [WildCard](https://github.com/LupusVirtute/LupusCMDFramework/wiki/WildCard)
 - Additional
   - [My own argument](https://github.com/LupusVirtute/LupusCMDFramework/wiki/ArgumentTypes)
   - [Dependency Injection](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Dependency-Injection)
