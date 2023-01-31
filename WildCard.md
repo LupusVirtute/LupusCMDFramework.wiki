@@ -24,4 +24,8 @@ class TestCMD {
 Output will be:  
 
 ![cmd-wildcard](https://user-images.githubusercontent.com/44524396/215787518-7d4ca1b9-d236-462c-b5bb-445f844f1867.gif)
-
+# Current types supported by wildcard
+- OfflinePlayer
+- Player
+- JavaPlugin
+- World
