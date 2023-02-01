@@ -44,7 +44,7 @@ My plugin.yml looks like this:
 ![image](https://user-images.githubusercontent.com/44524396/200073609-53e69208-4733-4f84-b075-7d8469540c78.png)
 
 # Named Injectable Dependencies
-Available since 0.8.1
+Available since 0.8.1   
 You can name your injectable dependencies for example:  
 ```kotlin
         NamedDependencyInjectorMap.addDependencies(this, hashMapOf(
