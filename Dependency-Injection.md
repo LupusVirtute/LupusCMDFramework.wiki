@@ -43,3 +43,37 @@ Produces following result:
 My plugin.yml looks like this:  
 ![image](https://user-images.githubusercontent.com/44524396/200073609-53e69208-4733-4f84-b075-7d8469540c78.png)
 
+# Named Injectable Dependencies
+Available since 0.8.1
+You can name your injectable dependencies for example:  
+```kotlin
+        NamedDependencyInjectorMap.addDependencies(this, hashMapOf(
+            "myPlugin" to this,
+            "someServer" to this.server
+        ))
+```
+This will set name to your injectable dependencies and then you need to give exact same naming in the Field of your command class:   
+Like this:
+
+```kotlin
+class TestCMD {
+    @NamedDependency
+    lateinit var someServer: Server
+        private set
+    @NamedDependency
+    var myPlugin: JavaPlugin? = null
+        private set
+    @NamedDependency
+    var somePluginNotMine: JavaPlugin? = null
+        private set
+
+    fun b(ex: Player): String {
+        return "Server version: ${someServer.version}\n" +
+                "My plugin Name: ${myPlugin?.name ?: "null"}\n" +
+                "somePluginNotMine: ${somePluginNotMine?.name ?: "null"}"
+    }
+}
+```
+This test code above produces following result:   
+
+![cmd-named-injectable-dependencies](https://user-images.githubusercontent.com/44524396/215977362-ff76288f-55fb-4a54-8764-3422deec61b2.gif)
