@@ -37,5 +37,5 @@ class YourPlugin : JavaPlugin() {
     }
 }
 ```
-With this code i can reset my commands and load them from my plugin folder
+With this code i can reset my commands and load them from my plugin folder   
 ![image](https://user-images.githubusercontent.com/44524396/216293470-0c1e2aa6-a20b-44ab-9a70-b8b02216aa1c.png)
