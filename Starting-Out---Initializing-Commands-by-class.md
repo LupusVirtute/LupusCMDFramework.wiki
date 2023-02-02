@@ -6,9 +6,9 @@ Following code is representing example initialization via class Scanner
 // If they're not enabled for plugin they will just throw warnings
 Scanner.initPluginI18n(plugin) // You just initialize I18n support for the plugin you need to enable it otherwise you don't get i18n support
 Scanner.initPluginTabComplete(plugin) // Enable tab completion
-
+val clazzScanner = ClazzScanner(plugin, packageName)ClazzScanner(plugin, packageName)
 val commands = listOf(
-  ClazzScanner(plugin, packageName).scan(YourClass::class.java),
+  clazzScanner.scan(YourClass::class.java),
 ) // List of scanned classes you need just to add your classes like this one i added to list
 // packageName - package name where class exists
 Scanner.registerCommands(plugin, commands.filterNotNull()) // We also filtered out the null commands
