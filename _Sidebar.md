@@ -1,4 +1,5 @@
 - [Maven installation](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Maven-Usage)
+- [Using in java](https://github.com/LupusVirtute/LCFJavaDemonstration)
 - Initializing commands
   - [Scanner](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Starting-Out---Initializing-Scanner)
   - [Class Scanner](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Starting-Out---Initializing-Commands-by-class)
