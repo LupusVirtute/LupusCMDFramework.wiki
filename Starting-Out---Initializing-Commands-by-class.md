@@ -18,5 +18,5 @@ Scanner.registerCommands(plugin, commands.filterNotNull()) // We also filtered o
   
 This is much faster method from quick testing done it is 5x faster because of the scanner not trying to get out information about classes in given package so it simplifies a lot of things you could also do this async but this would allow players to join whilst commands are not initialized
 
-## Note
+## Important Note
 Since 0.8.8.0 This doesn't bring big performance improvements all command scanning takes less than second on test cases since using ClassGraph library
