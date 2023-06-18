@@ -13,6 +13,14 @@ class SomeCMD {
   }
 }
 ```
+where key is `<key>` inside your message
+for following messages:
+
+```properties
+path-to-i18n-message=Your key is: <key>
+```
+This outputs to player following:
+`Your key is: value`
 
 # Other ways not recommended
 
