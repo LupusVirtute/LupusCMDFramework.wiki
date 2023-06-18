@@ -1,5 +1,19 @@
 You can also use I18n in commands  
-  
+
+
+# Recommended way to use i18n
+
+```kotlin
+class SomeCMD {
+  fun test(player: Player): I18nMessage{
+    val message = I18nMessage(yourPlugin, "path-to-i18n-message", arrayOf(
+       Placeholder.parsed("key", "value")
+    ))
+    return message
+  }
+}
+```
+
 Look at the following example:
 ```kotlin
 class SomeCMD {
