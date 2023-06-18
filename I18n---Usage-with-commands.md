@@ -13,8 +13,8 @@ class SomeCMD {
   }
 }
 ```
-where key is `<key>` inside your message
-for following messages:
+where key is `<key>` inside your message  
+for following properties file:
 
 ```properties
 path-to-i18n-message=Your key is: <key>
