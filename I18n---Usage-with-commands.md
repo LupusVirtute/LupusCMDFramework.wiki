@@ -14,6 +14,8 @@ class SomeCMD {
 }
 ```
 
+# Other ways not recommended
+
 Look at the following example:
 ```kotlin
 class SomeCMD {
