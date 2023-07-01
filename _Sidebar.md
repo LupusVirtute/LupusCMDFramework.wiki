@@ -37,6 +37,7 @@
   - [Current conditions list](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Current-Conditions-List)
   - [Current type list](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Current-Types-List)
   - [Edge Cases](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Edge-Cases)
+  - [Unused parameter](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Unused_parameter-warning)
 - Errors
   - [Infinite Loops](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Infinite-Loops)
   - [Invalid annotation type](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Invalid-annotation-error)
