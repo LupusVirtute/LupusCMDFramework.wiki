@@ -1,5 +1,6 @@
 With `ParamName("ParameterName")` you can modify default parameter name  
-With the following code you can replace default parameter name and set your own parameter for now they don't work with I18n
+With the following code you can replace default parameter name and set your own parameter  
+Since 0.7.15 it supports I18n Use it like that `@ParamName("<path-to-i18n-message>")`   
 ```kotlin
 @HelpCMD
 class TestCMD {
@@ -15,4 +16,4 @@ The code above creates the following:
 
 Notes: 
 - It doesnt works well with the @Syntax syntax replaces everything
-- Doesn't support I18n
+- Since 0.7.15 it supports I18n Use it like that `@ParamName("<path-to-i18n-message>")`   
