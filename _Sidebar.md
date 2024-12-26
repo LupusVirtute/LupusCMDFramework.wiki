@@ -31,6 +31,7 @@
     - [Optional](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Optional-Annotation)
     - [ParamName](https://github.com/LupusVirtute/LupusCMDFramework/wiki/ParamName)
     - [WildCard](https://github.com/LupusVirtute/LupusCMDFramework/wiki/WildCard)
+    - [Tab output Limit](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Limit-tab-output)
 - Additional
   - [My own argument](https://github.com/LupusVirtute/LupusCMDFramework/wiki/ArgumentTypes)
   - [Dependency Injection](https://github.com/LupusVirtute/LupusCMDFramework/wiki/Dependency-Injection)
